@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3fe0c0"/>
+      <stop offset="1" stop-color="#f2a93b"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3 58 17.5v29L32 61 6 46.5v-29L32 3Z" fill="#0a1128" stroke="url(#logoGrad)" stroke-width="2"/>
+  <path d="M32 14c7 9.5 11 15.7 11 21.2A11 11 0 1 1 21 35.2C21 29.7 25 23.5 32 14Z" fill="url(#logoGrad)"/>
+  <path d="M32 24c3.6 5 5.4 8.4 5.4 11.6a5.4 5.4 0 1 1-10.8 0c0-3.2 1.8-6.6 5.4-11.6Z" fill="#0a1128"/>
+</svg>
